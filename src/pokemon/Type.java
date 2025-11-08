@@ -1,0 +1,6 @@
+package pokemon;
+
+public enum Type {
+    COMBAT, DRAGON, EAU, ELECTRIQUE, FEU, GLACE, INSECT, NORMAL, PLANTE, POISON, PSY, ROCHE, SOL, SPECTRE, VOL
+
+}
